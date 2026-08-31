@@ -1,0 +1,61 @@
+{
+  "source": {
+    "fullName": "refinedev/refine",
+    "owner": "refinedev",
+    "name": "refine",
+    "url": "https://github.com/refinedev/refine",
+    "description": "A React Framework for building internal tools, admin panels, dashboards &amp; B2B apps with unmatched flexibility.",
+    "stars": 35602,
+    "language": "TypeScript",
+    "topics": [
+      "react",
+      "javascript",
+      "graphql",
+      "internal-tools",
+      "crud",
+      "admin",
+      "typescript",
+      "nextjs",
+      "headless",
+      "developer-tools",
+      "admin-ui",
+      "react-framework",
+      "frontend-framework",
+      "open-source-project",
+      "hacktoberfest",
+      "ant-design",
+      "low-code",
+      "nestjs",
+      "good-first-issue",
+      "react-hooks"
+    ],
+    "updatedDate": "2026-06-05T15:19:38Z"
+  },
+  "destination": "mdsaifullah05/refine",
+  "license": {
+    "category": "A",
+    "name": "MIT",
+    "redistributable": true,
+    "label": "Clearly Redistributable"
+  },
+  "securityScan": {
+    "passed": true,
+    "findings": []
+  },
+  "githubMetadata": {
+    "description": "A React Framework for building internal tools, admin panels, dashboards &amp; B2B apps with unmatched flexibility.",
+    "topics": [
+      "react",
+      "javascript",
+      "graphql",
+      "internal-tools",
+      "crud",
+      "admin",
+      "typescript",
+      "nextjs",
+      "headless",
+      "developer-tools"
+    ],
+    "visibility": "public"
+  }
+}
